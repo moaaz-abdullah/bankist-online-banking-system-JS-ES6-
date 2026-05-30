@@ -131,19 +131,6 @@ This project demonstrates:
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/ba861a0e-0378-4872-b1f2-3d6723d1e267" />
 
-
----
-
-## 👨‍💻 Author
-
-**Moaaz Abdullah**
-
-GitHub:
-https://github.com/moaaz-abdullah
-
-LinkedIn:
-https://linkedin.com/in/moaaz-abdullah-37b776285
-
 ---
 
 ## 📚 Course Credit
