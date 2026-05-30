@@ -137,6 +137,8 @@ This project demonstrates:
 
 This project was originally developed as part of **The Complete JavaScript Course** by **Jonas Schmedtmann**.
 
+### link : https://www.udemy.com/course/the-complete-javascript-course/
+
 I extended and customized the project by implementing additional features and modifications, including:
 
 * Custom account data
